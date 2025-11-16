@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký khuyến mãi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e6f2ff;
+      padding: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #004080;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 20px;
+      border: 2px solid #004080;
+      border-radius: 8px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    button {
+      background-color: #004080;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #003366;
+    }
+
+    .success {
+      text-align: center;
+      color: green;
+      font-weight: bold;
+      margin-top: 20px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h2>Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+  <form id="promoForm">
+    <table>
+      <tr>
+        <td>Họ và tên:</td>
+        <td><input type="text" name="name" value="Nguyễn Ngọc Quỳnh Nga" required></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ:</td>
+        <td><input type="text" name="address" value="2Bia Hùng Vương, Q10" required></td>
+      </tr>
+      <tr>
+        <td>Điện thoại:</td>
+        <td><input type="tel" name="phone" value="0909097506" required></td>
+      </tr>
+      <tr>
+        <td>Phái:</td>
+        <td>
+          <label><input type="radio" name="gender" value="Nam"> Nam</label>
+          <label><input type="radio" name="gender" value="Nữ" checked> Nữ</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Nghề nghiệp:</td>
+        <td><input type="text" name="job" value="Giáo viên"></td>
+      </tr>
+      <tr>
+        <td>Chọn sản phẩm tham gia:</td>
+        <td>
+          <label><input type="checkbox" name="product" value="Kem đánh răng"> Kem đánh răng</label><br>
+          <label><input type="checkbox" name="product" value="Bột giặt"> Bột giặt</label><br>
+          <label><input type="checkbox" name="product" value="Dầu gội đầu"> Dầu gội đầu</label><br>
+          <label><input type="checkbox" name="product" value="Sữa tắm"> Sữa tắm</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Số người dự đoán tham gia:</td>
+        <td><input type="text" name="guess" value="250000"></td>
+      </tr>
+    </table>
+    <button type="submit">Đồng ý</button>
+  </form>
+
+  <div id="message" class="success">
+    Bạn đã đăng ký thành công!!!
+  </div>
+
+  <script>
+    document.getElementById("promoForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("message").style.display = "block";
+    });
+  </script>
+</body>
+</html>

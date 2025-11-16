@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: brown;
+}
+
+.reading-list {
+    font-size: 18px;
+}
+
+.required {
+    color: black;
+}
+
+.optional {
+    color: red;
+}
+
+.week-title {
+    color: blue;
+    font-weight: bold;
+}
+
+ul li.required-item::before {
+    content: "• ";
+    color: black;
+}
+
+ul li.optional-item::before {
+    content: "• ";
+    color: red;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký khuyến mãi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    td {
+      padding: 8px;
+    }
+    input[type="text"], input[type="tel"], select {
+      width: 100%;
+      padding: 6px;
+    }
+    .success {
+      color: green;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+  <form id="promoForm">
+    <table>
+      <tr>
+        <td>Họ và tên:</td>
+        <td><input type="text" name="name" required></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ:</td>
+        <td><input type="text" name="address" required></td>
+      </tr>
+      <tr>
+        <td>Điện thoại:</td>
+        <td><input type="tel" name="phone" required></td>
+      </tr>
+      <tr>
+        <td>Phái:</td>
+        <td>
+          <input type="radio" name="gender" value="Nam"> Nam
+          <input type="radio" name="gender" value="Nữ"> Nữ
+        </td>
+      </tr>
+      <tr>
+        <td>Nghề nghiệp:</td>
+        <td><input type="text" name="job"></td>
+      </tr>
+      <tr>
+       ="Kem đánh răng"> Kem đánh răng<br>
+          <input type="checkbox" name="product" value="Bột giặt"> Bột giặt<br>
+          <input type="checkbox" name="product" value="Dầu gội đầu"> Dầu gội đầu<br>
+          <input type="checkbox" name="product" value="Sữa tắm"> Sữa tắm
+        </td>
+      </tr>
+      <tr>
+        <td>Số người dự đoán tham gia:</td>
+        <td><input type="text" name="guess"></td>
+      </tr>
+    </table>
+    <br>
+    <button type="submit">Đồng ý</button>
+  </form>
+
+  <div id="message" class="success" style="display:none;">
+    Bạn đã đăng ký thành công!!!
+  </div>
+
+  <script>
+    document.getElementById("promoForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("message").style.display = "block";
+    });
+  </script>
+</body>
+</html>
